@@ -4,19 +4,19 @@ This library implements the protocol required to attach a slave device to an ESP
 
 The following functions are implemented:
 
-#### attach_FUNC_JSON
+#### attach_FUNC_JSON()
 
 Used to attach a function in the slave device firmware which will be called when Tasmota requests a telemetry JSON.
 
-#### attach_FUNC_EVERY_SECOND
+#### attach_FUNC_EVERY_SECOND()
 
 Used to attach a function in the slave device firmware which will be called when Tasmota performs its FUNC_EVERY_SECOND callback (Occurs every 1 second)
 
-#### attach_FUNC_EVERY_100_MSECOND
+#### attach_FUNC_EVERY_100_MSECOND()
 
 Used to attach a function in the slave device firmware which will be called when Tasmota performs its FUNC_EVERY_100_MSECOND callback (Occurs every 100 milliseconds / 0,1 seconds)
 
-#### attach_FUNC_COMMAND_SEND
+#### attach_FUNC_COMMAND_SEND()
 
 Used to attach a function which will be called in the slave firmware that will receive a command which was sent from Tasmota using the `SlaveSend` command. The attached callback function needs to accept a char* as a parameter which will contain the content sent as a parameter to the `SlaveSend` command on the Tasmota device.
 
